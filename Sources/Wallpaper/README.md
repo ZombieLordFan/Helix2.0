@@ -1,0 +1,1 @@
+Reserved for wallpaper profiles, gallery metadata and profile switching.
