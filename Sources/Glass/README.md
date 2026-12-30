@@ -1,0 +1,1 @@
+Reserved for translucent surfaces, blur, tint and highlight rendering.
