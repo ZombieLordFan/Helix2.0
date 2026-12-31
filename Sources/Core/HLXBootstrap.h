@@ -2,5 +2,5 @@
 
 @interface HLXBootstrap : NSObject
 + (instancetype)sharedInstance;
-- (void)start;
+- (BOOL)start;
 @end
