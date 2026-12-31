@@ -1,9 +1,9 @@
 Package: com.helix.project
 Name: Helix 2.0
-Version: 0.1.0
+Version: 1.0.0
 Architecture: iphoneos-arm64
-Description: Rootless-first Lock Screen customization project (development skeleton).
+Description: Lock Screen clock, widgets, wallpapers, profiles and editor for iOS 15 rootless.
 Maintainer: Helix 2.0 Contributors
 Author: Helix 2.0 Contributors
 Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
